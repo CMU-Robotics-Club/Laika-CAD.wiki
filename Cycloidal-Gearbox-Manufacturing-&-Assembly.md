@@ -118,7 +118,6 @@ For this, the following parts are needed:
 
 {The 3d printed part is not here, because it honestly does not need to be glued on because the load pins will hold it anyways}
 
-
 # 6) Assembly
 This section provides instructions on how to assemble the entire gearbox out of the assembled sub-parts.
 
